@@ -1,0 +1,1 @@
+document.querySelectorAll('.faq button').forEach(b=>b.onclick=()=>{document.querySelectorAll('.faq button').forEach(x=>{x.setAttribute('aria-expanded',x===b);x.nextElementSibling.classList.toggle('on',x===b)})});
